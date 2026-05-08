@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>TeleSaúde Angola • Call Center Campanhas de Saúde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">
+        <i class="fas fa-heartbeat"></i> Tele<span>Saúde</span> Angola
+      </a>
+      <ul class="nav-links">
+        <li><a href="#">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#contacto">Solicitar Campanha</a></li>
+        <li><a href="#" class="btn-primary"><i class="fas fa-phone-alt"></i> 47 4002-8922 (Disque Saúde)</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h1>Call Center de <span class="highlight">Saúde Pública</span></h1>
+        <p>Marcação de consultas, rastreio de contactos e informação sanitária para campanhas do Ministério da Saúde, ONGs e empresas responsáveis.</p>
+        <div class="hero-buttons">
+          <a href="#contacto" class="btn-primary"><i class="fas fa-hand-holding-heart"></i> Contratar Serviço</a>
+          <a href="#servicos" class="btn-outline" style="border-color: white; color: white;">Ver Capacidades</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <i class="fas fa-stethoscope"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos">
+    <div class="container">
+      <div class="section-title">
+        <h2>O Que Fazemos</h2>
+        <p>Soluções completas de central de atendimento para campanhas de saúde pública em Angola.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-calendar-check"></i>
+          <h3>Marcação de Consultas</h3>
+          <p>Agendamento automatizado para postos de saúde, campanhas de vacinação e consultas de especialidade via voz e WhatsApp.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-people-arrows"></i>
+          <h3>Rastreio de Contactos</h3>
+          <p>Equipas treinadas para follow-up de casos, monitorização de quarentenas e notificação de exposição com protocolos do Ministério da Saúde.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-bullhorn"></i>
+          <h3>Divulgação de Informações</h3>
+          <p>Difusão de orientações oficiais via chamada automática, SMS, WhatsApp e bots interativos sobre prevenção e cuidados de saúde.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-chart-bar"></i>
+          <h3>Relatórios Epidemiológicos</h3>
+          <p>Dashboards em tempo real com dados de adesão, picos de contacto e indicadores para tomada de decisão das autoridades de saúde.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona -->
+  <section id="como-funciona" style="background: #f0f9ff;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Como Funciona</h2>
+        <p>Em poucos dias montamos a operação para a sua campanha de saúde.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step"><span>1</span> Briefing e definição dos protocolos de atendimento com a sua equipa de saúde.</div>
+        <div class="step"><span>2</span> Configuração dos canais (telefone, WhatsApp, chatbot) e integração com a base de dados.</div>
+        <div class="step"><span>3</span> Treino dos nossos agentes e ativação do assistente virtual com IA.</div>
+        <div class="step"><span>4</span> Operação 24H com monitorização em tempo real e relatórios diários.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Estatísticas de confiança -->
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <h3>+100</h3>
+        <p>Campanhas realizadas</p>
+      </div>
+      <div class="stat-item">
+        <h3>2,5M</h3>
+        <p>Cidadãos alcançados</p>
+      </div>
+      <div class="stat-item">
+        <h3>98,5%</h3>
+        <p>Satisfação utentes</p>
+      </div>
+      <div class="stat-item">
+        <h3>24H</h3>
+        <p>Disponibilidade</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Solicitar Campanha -->
+  <section id="contacto">
+    <div class="container">
+      <div class="section-title">
+        <h2>Solicitar uma Campanha</h2>
+        <p>Preencha os dados e um consultor especializado em saúde pública entrará em contacto.</p>
+      </div>
+      <div class="contact-form">
+        <form id="campaignForm">
+          <div class="form-group">
+            <input type="text" placeholder="Nome da Organização / Ministério" id="orgName" required>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Pessoa de contacto" id="contactPerson" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Email profissional" id="email" required>
+          </div>
+          <div class="form-group">
+            <select id="serviceType" required>
+              <option value="">Tipo de serviço desejado</option>
+              <option>Marcação de Consultas</option>
+              <option>Rastreio de Contactos</option>
+              <option>Divulgação de Informações</option>
+              <option>Completo (todos)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea rows="4" placeholder="Descreva a campanha e objectivos" id="message" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">Enviar Solicitação <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="logo" style="justify-content: center; margin-bottom: 10px;">
+        <i class="fas fa-heartbeat"></i> TeleSaúde Angola
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacidade de Dados de Saúde</a>
+        <a href="#">Termos de Serviço</a>
+        <a href="#">Seja um parceiro</a>
+      </div>
+      <p>© 2026 TeleSaúde Angola · Call Center de Saúde Pública. Todos os direitos reservados.</p>
+      <p style="margin-top: 10px;"><i class="fas fa-map-pin"></i> Luanda, Angola · <i class="fas fa-envelope"></i> campanhas@telesaude.co.ao</p>
+    </div>
+  </footer>
+
+  <!-- Assistente Virtual de Saúde (Chatbot) -->
+  <div class="chat-widget">
+    <div class="chat-bubble" id="chatBubble">
+      <i class="fas fa-comment-medical"></i>
+    </div>
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <span><i class="fas fa-robot"></i> Assistente de Saúde IA</span>
+        <i class="fas fa-times" id="closeChat" style="cursor: pointer;"></i>
+      </div>
+      <div class="chat-body" id="chatBody">
+        <div class="message bot"><span>👋 Olá! Sou o assistente virtual de saúde pública. Em que posso ajudar? (Ex: marcar consulta, sintomas, rastreio)</span></div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="chatInput" placeholder="Escreva a sua dúvida...">
+        <button id="sendChat"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
